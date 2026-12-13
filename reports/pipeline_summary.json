@@ -1,0 +1,156 @@
+{
+  "raw_rows": 7043,
+  "overall": {
+    "total_customers": 7043,
+    "churned_customers": 1869,
+    "churn_rate_pct": 26.54
+  },
+  "revenue_at_risk": {
+    "mrr_lost_to_churn": 139130.85,
+    "total_mrr": 456116.6,
+    "pct_revenue_at_risk": 30.5
+  },
+  "risk_score_validation": [
+    {
+      "risk_score": 7,
+      "customers": 335,
+      "churned": 263,
+      "churn_rate_pct": 78.51
+    },
+    {
+      "risk_score": 6,
+      "customers": 327,
+      "churned": 228,
+      "churn_rate_pct": 69.72
+    },
+    {
+      "risk_score": 5,
+      "customers": 755,
+      "churned": 434,
+      "churn_rate_pct": 57.48
+    },
+    {
+      "risk_score": 4,
+      "customers": 833,
+      "churned": 339,
+      "churn_rate_pct": 40.7
+    },
+    {
+      "risk_score": 3,
+      "customers": 849,
+      "churned": 233,
+      "churn_rate_pct": 27.44
+    },
+    {
+      "risk_score": 2,
+      "customers": 1094,
+      "churned": 226,
+      "churn_rate_pct": 20.66
+    },
+    {
+      "risk_score": 1,
+      "customers": 1183,
+      "churned": 96,
+      "churn_rate_pct": 8.11
+    },
+    {
+      "risk_score": 0,
+      "customers": 1667,
+      "churned": 50,
+      "churn_rate_pct": 3.0
+    }
+  ],
+  "strategic_recommendations": [
+    {
+      "flag_name": "flag_no_online_security",
+      "observation": "Customer has internet service but no online security add-on",
+      "likely_cause": "Security/privacy concerns unaddressed, perceived lower service value",
+      "recommended_action": "Bundle online security free for the first 2 months as part of a retention offer",
+      "expected_impact": "Correlates with segments showing above-average churn",
+      "priority": "Medium",
+      "customers_affected": 3498,
+      "churned_affected": 1461,
+      "flag_churn_rate_pct": 41.77,
+      "mrr_exposed": 264774.35,
+      "churned_mrr_exposed": 112762.75
+    },
+    {
+      "flag_name": "flag_no_tech_support",
+      "observation": "Customer has internet service but no tech support add-on",
+      "likely_cause": "Unresolved technical issues go unaddressed, leading to frustration",
+      "recommended_action": "Offer a free 3-month trial of the tech support add-on to at-risk segments",
+      "expected_impact": "Customers without tech support show a notably higher churn rate",
+      "priority": "Medium",
+      "customers_affected": 3473,
+      "churned_affected": 1446,
+      "flag_churn_rate_pct": 41.64,
+      "mrr_exposed": 259039.55,
+      "churned_mrr_exposed": 110709.8
+    },
+    {
+      "flag_name": "flag_month_to_month",
+      "observation": "Customer is on a month-to-month contract",
+      "likely_cause": "No lock-in period, low switching cost, easy to leave anytime",
+      "recommended_action": "Offer a discounted 1-year or 2-year contract upgrade (e.g. 10-15% off) before renewal date",
+      "expected_impact": "Month-to-month customers churn at the highest rate of all contract types",
+      "priority": "High",
+      "customers_affected": 3875,
+      "churned_affected": 1655,
+      "flag_churn_rate_pct": 42.71,
+      "mrr_exposed": 257294.15,
+      "churned_mrr_exposed": 120847.1
+    },
+    {
+      "flag_name": "flag_electronic_check",
+      "observation": "Customer pays via electronic check",
+      "likely_cause": "Historically correlated with higher friction / lower engagement payment method",
+      "recommended_action": "Incentivize switch to auto-pay (credit card or bank transfer) with a small one-time bill credit",
+      "expected_impact": "Electronic check payers show the highest churn rate among all payment methods",
+      "priority": "Medium",
+      "customers_affected": 2365,
+      "churned_affected": 1071,
+      "flag_churn_rate_pct": 45.29,
+      "mrr_exposed": 180345.0,
+      "churned_mrr_exposed": 84288.75
+    },
+    {
+      "flag_name": "flag_fiber_no_support",
+      "observation": "Fiber optic customer with no tech support and no online security",
+      "likely_cause": "Higher expectations and technical complexity compound dissatisfaction",
+      "recommended_action": "Proactively bundle a support package for all new fiber signups at onboarding",
+      "expected_impact": "Typically the single highest-churn segment",
+      "priority": "High",
+      "customers_affected": 1765,
+      "churned_affected": 971,
+      "flag_churn_rate_pct": 55.01,
+      "mrr_exposed": 151963.75,
+      "churned_mrr_exposed": 82817.75
+    },
+    {
+      "flag_name": "flag_new_customer",
+      "observation": "Customer is within their first 6 months (onboarding window)",
+      "likely_cause": "Poor onboarding experience, unmet early expectations",
+      "recommended_action": "Trigger a structured onboarding check-in call/email at day 30, 60, and 90; offer a first-90-days loyalty discount",
+      "expected_impact": "Early-tenure churn is disproportionately high",
+      "priority": "High",
+      "customers_affected": 1481,
+      "churned_affected": 784,
+      "flag_churn_rate_pct": 52.94,
+      "mrr_exposed": 81067.95,
+      "churned_mrr_exposed": 49896.1
+    },
+    {
+      "flag_name": "flag_high_charge_low_tenure",
+      "observation": "Customer pays >$70/month but has been with the company <= 12 months",
+      "likely_cause": "Price shock relative to perceived value in early relationship stage",
+      "recommended_action": "Proactive outreach explaining value/bundle savings; offer a loyalty discount tied to a 1-year commitment",
+      "expected_impact": "Reduces price-driven early churn",
+      "priority": "High",
+      "customers_affected": 875,
+      "churned_affected": 594,
+      "flag_churn_rate_pct": 67.89,
+      "mrr_exposed": 72693.55,
+      "churned_mrr_exposed": 49871.3
+    }
+  ]
+}
