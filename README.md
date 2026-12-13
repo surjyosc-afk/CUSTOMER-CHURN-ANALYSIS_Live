@@ -2,7 +2,11 @@
 
 An end-to-end data analytics project that goes beyond descriptive reporting: it identifies *why* customers churn, scores every customer's individual risk, and automatically prescribes specific retention actions — at both the individual-customer and strategic-portfolio level.
 
-**Stack:** Kaggle (data source) → MySQL 8.0 / SQLite (data modeling) → Power BI / Streamlit (visualization)
+**Stack:** Kaggle (data source) → MySQL 8.0 / SQLite (data modeling) → Power BI / Streamlit (visualization) → Railway (live hosting)
+
+**Live App:** https://churn-dashboard-production-3d7f076e.up.railway.app
+
+**Collaborators:** [Saptarshi Mandal](https://github.com/Saptarshi-Mandal-1234) & [Surjyo Shekhar Chatterjee](https://github.com/surjyosc-afk) — see [AUTHORS.md](AUTHORS.md) for contribution details.
 
 ---
 
@@ -44,9 +48,13 @@ Most churn analysis projects stop at "here's the churn rate by segment." This pr
 
 ```
 ├── README.md
+├── AUTHORS.md                             # collaboration & authorship breakdown
 ├── CONTRIBUTING.md
+├── Dockerfile                             # containerized Streamlit deployment
 ├── LICENSE
 ├── requirements.txt
+├── .streamlit/
+│   └── config.toml                        # Streamlit server & security defaults
 ├── app.py                                 # 6-page interactive Streamlit dashboard
 ├── dashboard/
 │   └── churn.pbix                         # 6-page Power BI workbook
@@ -81,10 +89,14 @@ Most churn analysis projects stop at "here's the churn rate by segment." This pr
 - **Python 3 + SQLite** — reproducible local pipeline (`scripts/run_pipeline.py`) and automated tests (`tests/test_pipeline.py`)
 - **Power BI & Streamlit** — 6-page interactive dashboards, DAX / Python what-if revenue simulator
 
-## Author & Contributors
+## Collaborators & Authors
 
-- **Saptarshi Mandal** *(Original Author)* — B.Tech Computer Science (Data Analytics focus), Institute of Engineering and Management, Kolkata · [LinkedIn](https://www.linkedin.com/in/saptarshi-mandal-cs) · [GitHub](https://github.com/Saptarshi-Mandal-1234)
-- **Surjyo** *(Contributor)* — Added `churned_mrr_exposed` computation to `sql/06_strategic_recommendations.sql`, built the reproducible SQLite pipeline (`scripts/run_pipeline.py`), 6-page Streamlit dashboard (`app.py`), automated verification suite (`tests/test_pipeline.py`), and updated repository documentation.
+This project is a joint analytics and engineering collaboration between:
+
+- **Saptarshi Mandal** — *Co-Author & Analytics Architect*: Designed the MySQL 8.0 pipeline (`sql/01`–`06`), 7-flag risk scoring engine, prescriptive recommendation playbook, 6-page Power BI workbook (`dashboard/churn.pbix`), and core business findings. · [LinkedIn](https://www.linkedin.com/in/saptarshi-mandal-cs) · [GitHub](https://github.com/Saptarshi-Mandal-1234)
+- **Surjyo Shekhar Chatterjee** — *Co-Author & Platform Engineer*: Added `churned_mrr_exposed` to `sql/06_strategic_recommendations.sql`, built the reproducible Python/SQLite pipeline (`scripts/run_pipeline.py`), 6-page interactive Streamlit dashboard (`app.py`), automated test suite (`tests/test_pipeline.py`), security hardening, and containerized Railway deployment (`Dockerfile`). · [GitHub](https://github.com/surjyosc-afk)
+
+See [AUTHORS.md](AUTHORS.md) for the full breakdown.
 
 ## Setup & Reproduce Outputs
 
